@@ -734,6 +734,7 @@ class OpponentInferenceTest(Quiet):
             trainer.close()
 
 
+@unittest.skipUnless(HAS_LEARNING, "Install the learning extra")
 class AfterstateTest(Quiet):
     def test_afterstate_inputs_match_the_played_position(self):
         from rackzero.features import to_tensors
